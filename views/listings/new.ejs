@@ -1,0 +1,43 @@
+<% layout("/layouts/boilerplate") %>
+<div class="row mt-3">
+    <div class="col-8 offset-2">
+    <h3>Create a New Listing</h3>
+    <form method="POST" action="/listings" class="new-label needs-validation" enctype="multipart/form-data" data-bs-validate novalidate> 
+        <div class="mb-3">
+            <label for="title" class="form-label">Title</label>
+            <input name="listing[title]" placeholder="Enter Title" type="text" class="form-control new-inp" required>
+             <div id="validationCustom01Feedback" class="invalid-feedback">Title is required</div>
+        </div>
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <textarea name="listing[description]" placeholder="Enter Description" class="form-control new-inp" required></textarea>
+            <div id="validationCustom01Feedback" class="invalid-feedback">Description is required</div>
+        </div>
+        <div class="mb-3">
+            <label for="image" class="form-label">Upload Image</label>
+            <input name="listing[image]" type="file" class="form-control new-inp">
+        </div>
+        <div class="row">
+            <div class="mb-3 col-4">
+            <label for="price" class="form-label">Price</label>
+            <input name="listing[price]" placeholder="Enter Price" type="text" class="form-control new-inp" required>
+            <div id="validationCustom01Feedback" class="invalid-feedback">Price is required</div>
+        </div>
+        <div class="mb-3 col-8">
+            <label for="country" class="form-label">Country</label>
+            <input name="listing[country]" placeholder="Enter Country" type="text" class="form-control new-inp" required>
+            <div id="validationCustom01Feedback" class="invalid-feedback">Country is required</div>
+        </div>
+        </div>
+        <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+            <input name="listing[location]" placeholder="Enter Location" type="text" class="form-control new-inp" required>
+            <div id="validationCustom01Feedback" class="invalid-feedback">Location is required</div>
+        </div>
+
+        <br /><br />
+        <button class="btn btn-dark add-btn">Add</button>
+        <br /><br />
+    </form>
+    </div>
+    </div>

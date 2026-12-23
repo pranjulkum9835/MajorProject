@@ -1,0 +1,211 @@
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #CFD8DC;
+  color: #37474F;
+}
+
+h3 {
+    color: black;
+}
+
+.container {
+    flex: 1;
+}
+
+.navbar{
+    height: 5rem;
+    background-color: #37474F;
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.f-info-links {
+    width: 100%;
+}
+
+.f-info-socials {
+    width: 100%;
+    font-size: 1.5rem;
+    color: #CFD8DC;
+}
+
+.f-info {
+    text-align: center;
+    height: 8rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+.listing-card {
+    border: none;
+    background-color: transparent;
+    margin-bottom: 1.5rem;
+}
+
+.card-img-top {
+    border-radius: 1rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 0;
+    margin-top: 0.5rem;
+}
+
+.card-text {
+    font-weight: 400;
+    color: black;
+}
+
+.listing-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-img-overlay {
+    opacity: 0;
+    border-radius: 1rem;
+}
+
+.card-img-overlay:hover {
+    opacity: 0.2;
+    background-color: gray;
+}
+
+footer {
+    background-color: #37474F;
+}
+
+.add-btn {
+    background-color: #fe424d;
+    border: none;
+}
+
+.edit-btn {
+    background-color: #fe424d;
+    border: none;
+}
+
+.show-img {
+    height: 30vh;
+}
+
+.btns {
+    display: flex;
+}
+
+.show-card {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.nav-option {
+    background-color: transparent;
+}
+
+.card-body {
+    border: none;
+}
+
+.nav-link {
+    color: #CFD8DC;
+}
+
+.f-info-links a{
+    color: #CFD8DC;
+}
+
+.copy-symb {
+    color: #CFD8DC;
+}
+
+.f-privacy {
+    margin-right: 0.5rem;
+}
+
+.new-label label {
+    color: black;
+}
+
+.new-inp {
+    background-color: #CFD8DC;
+    color:#263238;
+}
+
+.new-inp::placeholder {
+    color: #263238;
+}
+
+.edit-label label {
+    color: black;
+}
+
+.edit-inp {
+    background-color: #CFD8DC;
+    color: #263238;
+}
+
+.rating-inp {
+    color: #263238;
+}
+
+.comm-inp {
+    color: #263238;
+}
+
+.comm-text {
+    background-color: #CFD8DC;
+    color: #263238;
+    outline: none;
+}
+
+.review-inp {
+    color: #263238;
+}
+
+.review-card {
+    background-color: #CFD8DC;
+    border-radius: 0.5rem;
+}
+
+.review-body {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.edit-img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
+#map { 
+   height: 400px;
+   width: 80vh;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
